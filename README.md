@@ -154,7 +154,7 @@ What’s Included:
 * Sitemap
 * User Flows
 
-View UX Research & Planning File: 
+View UX Research & Planning File: https://www.figma.com/board/yhEv3zmqM2ZoDpHXUqGJuj/GiveGrow-Project?node-id=0-1&t=krOR6eUsGgd5MjFb-1
 
 2. Give Grow – Complete UI/UX Design File
 
@@ -177,6 +177,6 @@ What’s Included:
 
 This file documents the complete design process and demonstrates the final user experience, interface design, and interactions of the Give Grow platform.
 
-View Full UI/UX Design File:
+View Full UI/UX Design File: https://www.figma.com/design/Ex0qsrXsxFcOwmxHepl8hq/GG-Project?node-id=0-1&t=u2mw4bqf2I1GeqgY-1
 
 Give Grow – Supporting Ideas. Empowering Entrepreneurs. Creating Impact.
