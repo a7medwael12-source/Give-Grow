@@ -177,6 +177,8 @@ What’s Included:
 
 This file documents the complete design process and demonstrates the final user experience, interface design, and interactions of the Give Grow platform.
 
-View Full UI/UX Design File: https://www.figma.com/design/Ex0qsrXsxFcOwmxHepl8hq/GG-Project?node-id=0-1&t=u2mw4bqf2I1GeqgY-1
+View Full  Web UI/UX Design File: https://www.figma.com/design/Ex0qsrXsxFcOwmxHepl8hq/GG-Project?node-id=0-1&t=u2mw4bqf2I1GeqgY-1
+
+View Full  Mobile UI/UX Design File: https://www.figma.com/design/V3PObcuVHQT5J3VIwj7Ivq/Give-Grow-Final-Project?node-id=240-8191&t=18u61EdRzpyl0MOF-1
 
 Give Grow – Supporting Ideas. Empowering Entrepreneurs. Creating Impact.
